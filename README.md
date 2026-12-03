@@ -149,11 +149,11 @@ OpenClaw is an **agentic AI interface** that:
 
 | Component | Requirement |
 |-----------|-------------|
-| **OS** | macOS 11+ / Ubuntu 22.04+ / Windows (WSL2) |
-| **Runtime** | Node.js 22+ |
-| **RAM** | 2 GB (may crash during onboarding) |
-| **CPU** | 2 cores |
-| **Storage** | 10 GB SSD |
+| **OS** | macOS 13.5+ (menu bar app: 26.2+) / 64-bit Linux / Windows 10 20H2+ or 11 (native Windows Hub or WSL2) |
+| **Runtime** | Node.js 24.16+ or 26.1+ (Node 22 is no longer supported) |
+| **RAM** | 1 GB minimum, 2 GB recommended (building from source needs more than 4 GB) |
+| **CPU** | 1 vCPU |
+| **Storage** | ~500 MB |
 | **Network** | Stable internet connection |
 
 ### Recommended
@@ -1971,6 +1971,7 @@ Current OpenClaw operations include OpenTelemetry, Prometheus, dashboards, model
 - [pizero-openclaw](https://github.com/sebastianvkl/pizero-openclaw) - Raspberry Pi Zero voice assistant that streams transcribed speech through an OpenClaw gateway and renders responses on a PiSugar WhisPlay LCD.
 - [luci-app-openclaw](https://github.com/10000ge10000/luci-app-openclaw) - OpenWrt LuCI management plugin for installing, configuring, and controlling OpenClaw on router hardware.
 - [bailing](https://github.com/wwbin2017/bailing) - Chinese voice-assistant project that uses OpenClaw as a tool orchestration layer for higher-level agent tasks.
+- [Atomic Agent - OpenClaw System Requirements (2026)](https://atomicagent.io/blog/openclaw-system-requirements/) - Official minimums, Node 24.16+/26.1+ floor, Windows Hub, Raspberry Pi ratings, and RAM needed per local model size.
 
 ### Integration Guides
 

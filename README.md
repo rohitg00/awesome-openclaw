@@ -194,6 +194,7 @@ That's it. The wizard walks you through API key setup, channel configuration, an
 | **[Cloudflare Workers](https://docs.openclaw.ai/cloudflare)** | 5 min | Medium | Serverless enthusiasts |
 | **[OctoClaw](https://octoclaw.ai)** | Minutes | None | Fully managed EU hosting, GDPR-compliant, pre-provisioned number, AI starter budget |
 | **[xCloud Managed](https://xcloud.host/openclaw-hosting)** | 5 min | None | Full managed hosting |
+| **[MacRental](https://macrental.eu/openclaw-mac-hosting)** | 5 min | Medium | Dedicated Mac mini or Mac Studio rented by the day or month, for macOS-only features (iMessage, Apple apps) without buying a Mac |
 | **[Kimi Claw](https://kimi.com/bot)** | Instant | None | Browser-native OpenClaw in kimi.com, 5K+ skills, 40 GB storage |
 | **[Molty by Finna](https://molty.finna.ai)** | 30 sec | None | Multiple Molties, Mission Control, GitHub sync |
 | **[Manual VPS](https://docs.openclaw.ai/vps)** | 10 min | Medium | Full control |

@@ -351,6 +351,7 @@ These providers handle ALL the setup for you - no Docker, no terminal, no DevOps
 | **[1ClickClaw](https://1clickclaw.app/)** | $49 | < 1 min | 2 vCPU, 2 GB RAM | OpenClaw hosting for Telegram, Discord, and WhatsApp bot deployments | - |
 | **[OctoClaw](https://octoclaw.ai)** | $19-59 | Minutes | Managed | OpenClaw-based hosted AI specialist agents for marketing, sales, and support workflows | - |
 | **[RapidClaw](https://rapidclaw.dev)** | $29+ | Minutes | Managed | Built for non-technical operators - no Docker, no API keys, opinionated defaults, deploys in minutes | - |
+| **[ReClaude](https://reclaude.si/)** | $40-168 | Minutes | Dedicated Linux IPv4 / Mac mini M4 | Dedicated Linux IPv4 cloud desktop and overseas residential physical Mac mini M4 remote desktop for persistent OpenClaw / Claude hosting | - |
 
 ### Setup-as-a-Service (Freelancers)
 

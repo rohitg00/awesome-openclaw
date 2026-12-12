@@ -699,6 +699,8 @@ docker compose run --rm openclaw-cli security audit --deep
 - **280+ skills leak API keys and PII** ([Snyk](https://snyk.io/blog/openclaw-skills-credential-leaks-research/))
 - VirusTotal scanning now integrated
 - Always audit skills before installation
+- **[MCPMails](https://github.com/FlicLabs/mcpmails-mcp)** - Streamable HTTP MCP server (`https://mcpmails.com/mcp`) and OpenClaw skills (`mcpmails-physical`, `mcpmails-hyper-abm`) for shipping real physical USPS mail (postcards, First-Class letters, Certified Mail, EDDM) and managing custom-domain email with Stripe or HTTP x402 Base USDC.
+
 
 ### Security Tools
 

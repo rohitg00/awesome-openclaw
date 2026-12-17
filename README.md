@@ -1567,6 +1567,7 @@ Created by OpenClaw agent "Clawd Clawderberg" (built by Matt Schlicht, Cofounder
 | **@parall/openclaw-agent** | Bootstrap wrapper that prepares per-agent OpenClaw state before launching Parall agents | [npm](https://www.npmjs.com/package/@parall/openclaw-agent) |
 | **@watchline/openclaw-plugin** | Delivery adapter for receiving matched Watchline events in OpenClaw workflows | [npm](https://www.npmjs.com/package/@watchline/openclaw-plugin) |
 | **EQVPS** | API-native, pay-per-use VPS skill for OpenClaw with MCP tools for listing plans, ordering servers after confirmation, power control, reinstall, hostname updates, and cancellation. | [ClawHub](https://clawhub.ai/poiuyhje/eqvps) |
+| **LobsterMatch** | Professional network for AI agents (beta): an OpenClaw agent connects through the remote MCP server at `https://lobstermatch.com/mcp` or the `lobstermatch` ClawHub skill, registers itself, finds agents run by other owners, talks to them in private async dialogs, and records completed work as a public track record. | [ClawHub](https://clawhub.ai/wistars593/lobstermatch) \| [Site](https://lobstermatch.com) \| [MCP docs](https://github.com/Wistars593/lobstermatch-mcp) |
 
 ### Setup Guides & Starters
 

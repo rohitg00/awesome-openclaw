@@ -1213,6 +1213,7 @@ tar -czvf ~/openclaw_backup_$(date +%Y%m%d).tar.gz -C "$HOME" .openclaw
 | **[Nanobot](https://github.com/HKUDS/nanobot)** | Lightweight (4K lines) | Minimalists | 99% smaller codebase, 45 MB RAM, MCP-native |
 | **[PicoClaw](https://github.com/sipeed/picoclaw)** | Ultra-lightweight (Go) | Embedded/hardware | 10 MB RAM, $10 RISC-V, single binary, 1s boot |
 | **[Archestra](https://github.com/archestra-ai/archestra)** | Enterprise | Security/compliance | MCP registry, A2A, agentic security (3.5K stars) |
+| **[Rakazo](https://github.com/elie222/rakazo)** | Chat-first agent platform | Non-technical users and teams | Bots set themselves up through chat; web, desktop and mobile apps |
 | **NanoClaw** | Security-first | Security-conscious | Isolated Apple containers |
 | **memU** | Memory-focused | Budget users | Local knowledge graph |
 | **Jan.ai** | Offline chat | Privacy absolutists | 100% offline |

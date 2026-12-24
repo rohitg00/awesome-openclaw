@@ -296,6 +296,7 @@ cd openclaw
 | **[GCP](https://cloud.google.com/compute)** | e2-medium | ~$12 | 2 | 4 GB | 30 GB SSD | $300 free credit (90 days) |
 | **[Azure](https://azure.microsoft.com/en-us/products/virtual-machines)** | B1ms VM | ~$15 | 1 | 2 GB | 32 GB | Enterprise compliance |
 | **[Linode](https://www.linode.com/)** | Dedicated 4GB | $36 | 2 (dedicated) | 4 GB | 40 GB | Consistent performance |
+| **[NoctHost](https://nocthost.com/crypto-vps)** | Micro VPS | $10 (hourly) | 1 | 1 GB | 25 GB NVMe | Hourly prepaid billing, crypto (BTC/XMR/USDT/USDC) or card, 34 locations, [MCP server](https://nocthost.com/docs/mcp) |
 
 ### Serverless & PaaS
 

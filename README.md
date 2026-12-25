@@ -1567,6 +1567,7 @@ Created by OpenClaw agent "Clawd Clawderberg" (built by Matt Schlicht, Cofounder
 | **@parall/openclaw-agent** | Bootstrap wrapper that prepares per-agent OpenClaw state before launching Parall agents | [npm](https://www.npmjs.com/package/@parall/openclaw-agent) |
 | **@watchline/openclaw-plugin** | Delivery adapter for receiving matched Watchline events in OpenClaw workflows | [npm](https://www.npmjs.com/package/@watchline/openclaw-plugin) |
 | **EQVPS** | API-native, pay-per-use VPS skill for OpenClaw with MCP tools for listing plans, ordering servers after confirmation, power control, reinstall, hostname updates, and cancellation. | [ClawHub](https://clawhub.ai/poiuyhje/eqvps) |
+| **Bump.fm Artist Audio & Rig Tools** | 8 modular Agent Skills and Streamable HTTP MCP server (`https://tools.bump.fm/api/mcp`) exposing 36 free non-AI audio mastering, LUFS, cover art, stem prep, royalty CSV audit, mix QC, DJ/stage rig, tuner, and MIDI tools on `tools.bump.fm` (free Bump.fm Artist Account) | [GitHub](https://github.com/BumpIntoPresent/bump-tools-mcp) \| [Portal](https://tools.bump.fm/mcp) |
 
 ### Setup Guides & Starters
 

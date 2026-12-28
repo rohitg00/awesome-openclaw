@@ -1211,6 +1211,7 @@ tar -czvf ~/openclaw_backup_$(date +%Y%m%d).tar.gz -C "$HOME" .openclaw
 | Alternative | Type | Best For | Key Advantage |
 |-------------|------|----------|---------------|
 | **[Nanobot](https://github.com/HKUDS/nanobot)** | Lightweight (4K lines) | Minimalists | 99% smaller codebase, 45 MB RAM, MCP-native |
+| **[Alook](https://alook.ai)** | Multiplayer IM ([Apache-2.0](https://github.com/alookai/alook)) | Teams & communities | Connect local Claude Code, Codex, OpenCode & Pi into shared channels; $0 per-seat, zero model markup |
 | **[PicoClaw](https://github.com/sipeed/picoclaw)** | Ultra-lightweight (Go) | Embedded/hardware | 10 MB RAM, $10 RISC-V, single binary, 1s boot |
 | **[Archestra](https://github.com/archestra-ai/archestra)** | Enterprise | Security/compliance | MCP registry, A2A, agentic security (3.5K stars) |
 | **NanoClaw** | Security-first | Security-conscious | Isolated Apple containers |

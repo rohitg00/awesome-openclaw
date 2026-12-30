@@ -1074,6 +1074,7 @@ Configure multiple agents with separate workspaces, personas, auth profiles, and
 | **[Jorgut OpenClaw Desktop](https://github.com/Jorgut/openclaw-desktop)** | Desktop | Available | Tauri desktop wrapper that starts OpenClaw Gateway and guides first-run setup. |
 | **[Claw Companion Android](https://github.com/alnoori1/claw-companion-android)** | Android | Available | Android client for connecting to OpenClaw gateways through QR setup payloads, Tailscale Funnel, or manual endpoints. |
 | **[ClawChat](https://github.com/CarolLILI/clawchat)** | Mobile | Available | Flutter chat client for OpenClaw Gateway conversations. |
+| **[ClawLens for G2](https://github.com/hummusonrails/ClawLens)** | iPhone / Even Realities G2 | Available | Free companion for OpenClaw with customizable dashboards and optional self-hosted bridge; noncommercial source license ([App Store](https://apps.apple.com/us/app/clawlens-for-g2/id6852341595)) |
 
 ### Monitoring & Dashboards
 

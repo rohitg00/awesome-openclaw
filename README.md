@@ -351,6 +351,7 @@ These providers handle ALL the setup for you - no Docker, no terminal, no DevOps
 | **[1ClickClaw](https://1clickclaw.app/)** | $49 | < 1 min | 2 vCPU, 2 GB RAM | OpenClaw hosting for Telegram, Discord, and WhatsApp bot deployments | - |
 | **[OctoClaw](https://octoclaw.ai)** | $19-59 | Minutes | Managed | OpenClaw-based hosted AI specialist agents for marketing, sales, and support workflows | - |
 | **[RapidClaw](https://rapidclaw.dev)** | $29+ | Minutes | Managed | Built for non-technical operators - no Docker, no API keys, opinionated defaults, deploys in minutes | - |
+| **[ClawStation.ai](https://clawstation.ai)** | $15 | < 1 min | 2 vCPU, 4 GB RAM, 40 GB disk | OpenClaw or Hermes on your own isolated container, root SSH, web terminal, daily backups with self-serve restore, managed upgrades, BYOK no markup | 7-day free trial |
 
 ### Setup-as-a-Service (Freelancers)
 
